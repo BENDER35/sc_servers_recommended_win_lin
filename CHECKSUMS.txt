@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+45853b4d53541260960bc0f86d39be3f259f715b327b4dd85e62f1575451f19f  sc_servers_recommended_win_lin_v1.0.0.zip
+2ae38fd669b1c3b3ca7ceb5c2e0aeb72010ff12592aa3c79371bc195ea600899  install_servers_recommended.ps1
